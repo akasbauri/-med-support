@@ -1,0 +1,176 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-image:linear-gradient(to bottom right, #bad0d3, #1e6696);
+    color: #333;
+}
+
+.team-section {
+    text-align: center;
+    padding: 20px;
+}
+
+.team-title {
+    font-size: 36px;
+    color: #003087;
+    margin-bottom: 20px;
+}
+
+.team-member {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    background-color: #d8e6ea;
+    margin: 20px auto;
+    border-radius: 8px;
+    box-shadow: 0 6px 8px rgba(0, 0, 0, 0.1);
+    width: 80%;
+    max-width: 900px;
+    overflow: hidden;
+}
+
+.member-photo {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin: 20px;
+    flex-shrink: 0;
+}
+
+.member-info {
+    text-align: left;
+    padding: 20px;
+    flex: 1;
+}
+
+.member-info h2 {
+    font-size: 22px;
+    color: #003087;
+    margin: 0;
+}
+
+.member-title {
+    font-size: 16px;
+    color: #555;
+    margin: 5px 0;
+}
+
+.member-description {
+    font-size: 14px;
+    color: #666;
+}
+
+
+
+
+#logo1 {
+    width: 50px;
+    height: 50px;
+    color: black;
+    margin-top: 0;
+    margin-left: 2px;
+    background-size: cover;
+    display: flex;
+}
+
+#medcarelogo {
+    width: 50px;
+    height: 50px;
+    border: 2px solid black;
+    border-radius: 25px;
+}
+
+
+
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+.content {
+    padding: 20px;
+    text-align: center;
+}
+
+footer {
+    background-color: #222;
+    color: #fff;
+    padding: 20px 0;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding: 0 20px;
+}
+
+.footer-section {
+    flex: 1 1 200px;
+    margin: 10px;
+}
+
+.footer-section h4 {
+    margin-bottom: 10px;
+}
+
+.footer-section ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-section ul li {
+    margin-bottom: 8px;
+}
+
+.footer-section ul li a {
+    color: #ccc;
+    text-decoration: none;
+}
+
+.footer-section ul li a:hover {
+    color: #fff;
+    text-decoration: underline;
+}
+
+.social-links a {
+    color: #ccc;
+    text-decoration: none;
+    margin-right: 10px;
+}
+
+.social-links a:hover {
+    color: #fff;
+}
+
+form input {
+    padding: 8px;
+    margin-right: 10px;
+    border: none;
+    border-radius: 4px;
+}
+
+form button {
+    padding: 8px 15px;
+    border: none;
+    border-radius: 4px;
+    background-color: #0d6efd;
+    color: #fff;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: #0b5ed7;
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 20px;
+    border-top: 1px solid #444;
+    padding-top: 10px;
+}
